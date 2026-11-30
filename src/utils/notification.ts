@@ -33,7 +33,7 @@ export async function enviarNotificacoes() {
         select: {
           nome: true,
           dosagem: true,
-          unidadeDosagem: true,
+          unidade_dosagem: true,
           data_inicio: true,
           frequencia: true,
           id: true,
